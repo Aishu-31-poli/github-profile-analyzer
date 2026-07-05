@@ -1,0 +1,51 @@
+{
+  "info": {
+    "name": "GitHub Profile Analyzer",
+    "description": "Endpoints for the GitHub Profile Analyzer Node.js/Express/MySQL API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Analyze GitHub Profile",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/analyze/octocat",
+          "host": ["{{baseUrl}}"],
+          "path": ["analyze", "octocat"]
+        }
+      }
+    },
+    {
+      "name": "Get All Profiles",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/profiles",
+          "host": ["{{baseUrl}}"],
+          "path": ["profiles"]
+        }
+      }
+    },
+    {
+      "name": "Get Single Profile",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/profiles/octocat",
+          "host": ["{{baseUrl}}"],
+          "path": ["profiles", "octocat"]
+        }
+      }
+    }
+  ]
+}
